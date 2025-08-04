@@ -1,0 +1,92 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: hwb(0 78% 22%);
+  font-family: "Source Sans 3", sans-serif;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.container {
+  width: 375px;
+  background-color: white;
+}
+
+header {
+  padding: 15px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #c6c6c6;
+}
+
+.user-details {
+  display: flex;
+  padding: 10px;
+  gap: 8px;
+  align-items: center;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 0.81rem;
+}
+
+address {
+  font-weight: 400;
+  font-size: 0.75rem;
+}
+
+/* images */
+
+.logo-img {
+  width: 127px;
+}
+
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  padding: 5px 10px;
+  padding-top: 0;
+  font-size: 13px;
+  font-weight: 700px;
+}
+
+.user-img-post {
+  width: 375px;
+}
+
+.interactions {
+  padding: 10px;
+  display: flex;
+  gap: 16px;
+}
+
+.icon {
+  width: 22px;
+}
+
+.icon:hover {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.likes {
+  padding: 5px 10px;
+  padding-top: 0;
+  margin: 0;
+  font-weight: 700;
+  font-size: 13px;
+}
